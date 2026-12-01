@@ -1,0 +1,7 @@
+{
+  "name": "Concat",
+  "description": "The free, open-source, cross-platform video editor for the web.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
